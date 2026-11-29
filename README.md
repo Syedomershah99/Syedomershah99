@@ -1,12 +1,14 @@
 <div align="center">
 
-# Hey, I'm Omer! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+# Hey, I'm Omer (Syed Omer Shah)! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 
-**AI Engineer | MS in AI @ SUNY Buffalo | Researcher | Builder**
+**AI Engineer | MS Engineering Science, University at Buffalo (Dec 2026) | Researcher | Builder**
 
 [![LinkedIn](https://img.shields.io/badge/-Syed_Omer_Shah-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/syed-omer-shah)
 [![Email](https://img.shields.io/badge/-syedomer@buffalo.edu-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:syedomer@buffalo.edu)
 [![Hugging Face](https://img.shields.io/badge/-OmerShah-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/OmerShah)
+[![ORCID](https://img.shields.io/badge/-0009--0006--2463--2610-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0006-2463-2610)
+[![Google Scholar](https://img.shields.io/badge/-Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=rfOAmZcAAAAJ&hl=en)
 [![Profile Views](https://komarev.com/ghpvc/?username=syedomershah99&color=blueviolet&style=flat)](https://github.com/Syedomershah99)
 
 </div>
@@ -17,7 +19,7 @@
 class Omer:
     def __init__(self):
         self.role       = "AI Engineer & Researcher"
-        self.school     = "MS in Artificial Intelligence @ SUNY Buffalo"
+        self.school     = "MS Engineering Science, University at Buffalo (Dec 2026)"
         self.interests  = ["Agentic AI", "LLMs", "Multi-Modal Learning", "Bayesian Optimization"]
         self.fun_fact   = "I've won 3 hackathons back-to-back and still can't fix my sleep schedule"
     
@@ -44,7 +46,7 @@ class Omer:
 - Multi-modal Transformers (GNN + 3D fusion)
 - Bayesian Optimization for materials discovery
 - Bayesian Optimization for medical imaging on HPC
-- 4 publications (arXiv, Springer, SNMMI)
+- First-author IEEE NSS/MIC/RTSD 2026 oral, first-author arXiv preprint, co-author on 2 SNMMI 2026 meeting abstracts
 
 </td>
 <td width="50%">
@@ -118,10 +120,10 @@ class Omer:
 
 | # | Title | Venue |
 |:-:|:------|:------|
-| 1 | **MolFM-Lite**: Multi-Modal Molecular Property Prediction | [arXiv:2602.22405](https://arxiv.org/abs/2602.22405) (2026) |
-| 2 | **VMatter**: AI-Enabled IoT Patient Monitoring | Oral @ ICMLDSSIA-2025, Springer Nature |
-| 3 | Quantitative Framework for Optimizing SPECT Design | Oral @ SNMMI 2026 |
-| 4 | Multiplexing-Induced Ghost Artifact in SPECT | Poster @ SNMMI 2026 |
+| 1 | Multi-Objective Bayesian Optimization of Self-Collimating SPECT System Design Using Quantitative Imaging Metrics | First-author oral #3200 @ IEEE NSS/MIC/RTSD 2026 |
+| 2 | **MolFM-Lite**: Multi-Modal Molecular Property Prediction | First author, [arXiv:2602.22405](https://arxiv.org/abs/2602.22405) (2026) |
+| 3 | A Quantitative Framework for Optimizing Multi-Pinhole and Self-Collimating SPECT Design | Co-author (as "Omer Shah"). Meeting abstract, J Nucl Med 67 (suppl 1), 2026. SNMMI 2026 oral presented by Harsh Tripathi |
+| 4 | Quantifying Multiplexing-Induced Ghost Artifact via a Projection Sampling Similarity Index in SPECT | Co-author (as "Omer Shah"). Meeting abstract, J Nucl Med, 2026. SNMMI 2026 poster presented by Siddharth Mehta |
 
 ---
 
